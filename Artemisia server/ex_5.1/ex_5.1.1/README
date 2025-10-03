@@ -1,0 +1,2 @@
+Compile: g++ -O2 -fno-tree-vectorize -std=c++17 -o ex_5.1.1 ex_5.1.1.cpp -pthread
+Run:     ./ex_5.1.1 -> ex_5.1.1.csv

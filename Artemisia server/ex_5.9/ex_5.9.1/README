@@ -1,0 +1,2 @@
+g++ -O2 -o true_fetch_width ex_5.9.1.cpp
+./true_fetch_width -> true_fetch_width.csv

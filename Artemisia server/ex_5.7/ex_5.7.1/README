@@ -1,0 +1,10 @@
+g++ -O2 -o ex_5.7.1 ex_5.7.1.cpp
+./ex_5.7.1 4096 > tlb_4k_data.csv
+
+To find associativity 
+g++ -O3 -o tlb_assoc tlb_assoc.cpp
+./tlb_assoc 4096 8192 > tlb_assoc.txt //L1 
+./tlb_assoc 4096 131072 > l2_assoc.csv //L2
+
+
+

@@ -1,0 +1,14 @@
+Multi-Level Cache Latency Benchmark (in CPU Cycles)
+Targeting L1d=32KB, L2=256KB, L3=60MB
+----------------------------------------
+Performing 100 million memory accesses per test.
+
+L1 Cache Hit (working set: 16 KB): 17.72 cycles
+L2 Cache Hit (working set: 128 KB): 48.59 cycles
+L3 Cache Hit (working set: 4 MB): 215.49 cycles
+Main Memory Hit (working set: 128 MB): 870.12 cycles
+
+--- Estimated Miss Penalties (in CPU Cycles) ---
+L1 Miss Penalty (L2 Hit - L1 Hit):   30.86 cycles
+L2 Miss Penalty (L3 Hit - L2 Hit):   166.90 cycles
+L3 Miss Penalty (Mem Hit - L3 Hit):  654.63 cycles

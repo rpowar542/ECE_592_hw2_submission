@@ -1,0 +1,2 @@
+g++ -O2 -mavx2 -march=native ex_5.5.2.cpp -o ex_5.5.2
+./ex_5.5.2 -> ex_5.5.2.csv

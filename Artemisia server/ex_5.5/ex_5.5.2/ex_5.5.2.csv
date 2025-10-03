@@ -1,0 +1,7 @@
+--- AVX2 VPXOR Latency ---
+Total Operations:       300000000
+Total Cycles (w/ ops):  431790518
+Loop Overhead Cycles:   53965492
+Net Cycles (for ops):   377825026
+---------------------------------
+Latency (Cycles/Op):  1.25942

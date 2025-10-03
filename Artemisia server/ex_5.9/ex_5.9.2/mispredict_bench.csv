@@ -1,0 +1,6 @@
+--- Pipeline Depth Estimation ---
+Cycles per mispredicted iteration: 42.54
+Measured baseline for correct prediction:  26.58
+-----------------------------------------
+Estimated Branch Misprediction Penalty: 16 cycles
+-----------------------------------------

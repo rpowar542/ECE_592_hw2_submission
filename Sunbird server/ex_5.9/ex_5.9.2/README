@@ -1,0 +1,2 @@
+g++ -O0 -march=native -o mispredict_bench mispredict_bench.cpp
+./mispredict_bench -> mispredict_bench.csv

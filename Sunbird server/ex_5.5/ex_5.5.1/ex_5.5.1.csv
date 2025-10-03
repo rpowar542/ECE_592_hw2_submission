@@ -1,0 +1,6 @@
+--- AVX2 VPXOR Throughput ---
+Total Operations: 300000000
+Total Cycles:     120152853
+---------------------------------
+CPI (Cycles Per Instruction): 0.40051
+IPC (Instructions Per Cycle): 2.49682

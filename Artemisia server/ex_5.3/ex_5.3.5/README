@@ -1,0 +1,2 @@
+g++ -O3 -march=native -o ex_5.3.5 ex_5.3.5.cpp
+./ex_5.3.5 -> ex_5.3.5.csv

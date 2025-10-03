@@ -1,0 +1,15 @@
+### Step 1: Establishing Baselines ###
+Baseline - Main Memory Access (L1/L2/L3 Miss): 570 cycles
+Baseline - Cache Access (Likely L3 Hit):       40 cycles
+
+### Step 2: Running Cross-Core Eviction Test ###
+Performing 1000 trials...
+
+### Step 3: Analyzing Results ###
+Median re-access time after LLC eviction: 116 cycles
+Decision Threshold (midpoint): 305 cycles
+
+## Conclusion ##
+Result: The median time is close to the cache hit baseline.
+This means the data remained in a private cache (L1/L2) after LLC eviction.
+Verdict: Your LLC is NON-INCLUSIVE.
